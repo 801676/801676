@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi 👋, I'm Koushik Ghosh
 
-<!--
-**801676/801676** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 VLSI Engineer
+🌱 Learning VLSI, Python and Web Development
+📫 Email: Koushik80167626@gmail.com
 
-Here are some ideas to get you started:
+## Skills
+- Verilog
+- Python
+- HTML
+- CSS
+  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+M.Tech Thesis"VLSI Architecture of Atrous Spatial Pyramid
+Pooling Using Multi-Rate Dilated Convolution For
+Image Segmentation"
